@@ -1,0 +1,28 @@
+# Secrets CRITIQUES
+.env
+.env.*
+.env.local
+.env.production
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+
+# IDE / Éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS Windows/Mac
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+.LOG
+
+# Builds
+dist/
+build/
